@@ -13,7 +13,7 @@
     "react-dom": "^19.1.1",
     "react-router-dom": "^7.9.3",
     "@google/genai": "^1.21.0",
-    "@supabase/supabase-js": "^2.44.4",
+    "@supabase/supabase-js": "^2.112.4",
     "recharts": "^3.2.1",
     "lucide-react": "^0.417.0",
     "framer-motion": "^12.0.0",
