@@ -14,7 +14,7 @@
     "react-router-dom": "^7.9.3",
     "@google/genai": "^1.21.0",
     "@supabase/supabase-js": "^2.44.4",
-    "recharts": "^3.2.1",
+    "recharts": "^3.10.1",
     "lucide-react": "^0.417.0",
     "framer-motion": "^12.0.0",
     "cobe": "^0.6.3",
