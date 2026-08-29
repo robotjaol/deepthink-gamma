@@ -1,0 +1,55 @@
+name: Feature request
+description: Propose an improvement grounded in a user need
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues and roadmap items for a similar proposal.
+          required: true
+        - label: I have described the problem, not only a preferred implementation.
+          required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or opportunity
+      description: Who experiences this problem, and in what context?
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome
+      description: What would become easier, safer, or more valuable?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed approach
+      description: Optional. Describe the smallest useful solution and alternatives considered.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Product area
+      options:
+        - Simulation experience
+        - AI feedback and evaluation
+        - Dashboard and progression
+        - Community challenges
+        - Supabase migration
+        - Security and privacy
+        - Developer experience
+        - Documentation
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Add research, mockups, accessibility considerations, or trade-offs.
