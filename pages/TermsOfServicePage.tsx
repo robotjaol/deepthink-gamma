@@ -1,35 +1,26 @@
 import React from 'react';
 import StaticPageLayout from '../components/layout/StaticPageLayout';
 
-const TermsOfServicePage: React.FC = () => {
-  return (
-    <StaticPageLayout title="Terms of Service">
-      <p className='text-sm text-gray-500 dark:text-gray-400'>Last Updated: {new Date().toLocaleDateString()}</p>
-      <p>
-        Please read these Terms of Service ("Terms") carefully before using the DeepThink platform operated by us. Your access to and use of the service is conditioned upon your acceptance of and compliance with these Terms.
-      </p>
-      <h2 className="text-3xl font-bold pt-4">1. Accounts</h2>
-      <p>
-        When you create an account with us, you guarantee that you are above the age of 18 and that the information you provide is accurate, complete, and current. You are responsible for safeguarding the password that you use to access the service.
-      </p>
-      <h2 className="text-3xl font-bold pt-4">2. Use of Service</h2>
-      <p>
-        You agree not to use the service for any purpose that is illegal or prohibited by these Terms. You may not use the platform in any manner that could damage, disable, or impair the service.
-      </p>
-      <h2 className="text-3xl font-bold pt-4">3. Intellectual Property</h2>
-      <p>
-        The service and its original content, features, and functionality are and will remain the exclusive property of DeepThink and its licensors. Our trademarks may not be used in connection with any product or service without our prior written consent.
-      </p>
-      <h2 className="text-3xl font-bold pt-4">4. Termination</h2>
-      <p>
-        We may terminate or suspend your account immediately, without prior notice or liability, for any reason whatsoever, including without limitation if you breach the Terms.
-      </p>
-       <h2 className="text-3xl font-bold pt-4">5. Changes to Terms</h2>
-      <p>
-        We reserve the right, at our sole discretion, to modify or replace these Terms at any time. We will provide at least 30 days' notice prior to any new terms taking effect.
-      </p>
-    </StaticPageLayout>
-  );
-};
+const TermsOfServicePage: React.FC = () => (
+  <StaticPageLayout title="Experimental Use Notice">
+    <p className="text-sm text-gray-500 dark:text-gray-400">Last reviewed: August 30, 2026</p>
+    <p>
+      DeepThink is experimental open-source alpha software. It is provided for exploration, learning, testing, and contribution—not as a production service or a substitute for qualified professional judgment.
+    </p>
+
+    <h2 className="text-3xl font-bold pt-4">Use carefully</h2>
+    <ul className="list-disc pl-6 space-y-2">
+      <li>Expect incomplete features, dummy data, breaking changes, errors, downtime, and inaccurate or biased AI output.</li>
+      <li>Do not use the alpha with confidential, personal, regulated, employer-sensitive, or high-stakes data.</li>
+      <li>Do not rely on generated scenarios, scores, feedback, or suggested resources for medical, legal, financial, hiring, safety, or other consequential decisions.</li>
+      <li>You are responsible for reviewing any output and for complying with the rules that apply to your own use.</li>
+    </ul>
+
+    <h2 className="text-3xl font-bold pt-4">Open-source license</h2>
+    <p>
+      Use, copying, modification, and distribution of the repository are governed by the <a href="https://github.com/robotjaol/deepthink-gamma/blob/master/LICENSE" target="_blank" rel="noreferrer" className="text-light-accent dark:text-dark-accent font-semibold">MIT License</a>, including its “as is” warranty and liability disclaimer. This notice does not add a commercial subscription, support commitment, or service-level promise.
+    </p>
+  </StaticPageLayout>
+);
 
 export default TermsOfServicePage;

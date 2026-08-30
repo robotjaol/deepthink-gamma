@@ -18,7 +18,7 @@ const ScenarioSessionPage = React.lazy(() => import('./pages/dashboard/ScenarioS
 const LeaderboardPage = React.lazy(() => import('./pages/dashboard/LeaderboardPage'));
 const HistoryPage = React.lazy(() => import('./pages/dashboard/HistoryPage'));
 const AboutPage = React.lazy(() => import('./pages/AboutPage'));
-const CareersPage = React.lazy(() => import('./pages/CareersPage'));
+const CommunityPage = React.lazy(() => import('./pages/CommunityPage'));
 const ContactPage = React.lazy(() => import('./pages/ContactPage'));
 const PrivacyPolicyPage = React.lazy(() => import('./pages/PrivacyPolicyPage'));
 const TermsOfServicePage = React.lazy(() => import('./pages/TermsOfServicePage'));
@@ -55,7 +55,8 @@ const App: React.FC = () => {
             <Route path="/" element={<LandingPage />} />
             <Route path="/login" element={<LoginPage />} />
             <Route path="/about" element={<AboutPage />} />
-            <Route path="/careers" element={<CareersPage />} />
+            <Route path="/community" element={<CommunityPage />} />
+            <Route path="/careers" element={<Navigate to="/community" replace />} />
             <Route path="/contact" element={<ContactPage />} />
             <Route path="/privacy" element={<PrivacyPolicyPage />} />
             <Route path="/terms" element={<TermsOfServicePage />} />

@@ -13,7 +13,7 @@ const LoginPage: React.FC = () => {
   const [view, setView] = useState<'login' | 'signup' | 'forgot-password' | 'reset-sent'>('login');
 
   const [name, setName] = useState('');
-  const [email, setEmail] = useState('user@deepthink.com');
+  const [email, setEmail] = useState('demo@example.com');
   const [password, setPassword] = useState('password');
   
   const [error, setError] = useState('');
@@ -127,17 +127,17 @@ const LoginPage: React.FC = () => {
                         animate="visible"
                         exit="exit"
                     >
-                        <h2 className="text-3xl font-bold mb-2">Welcome Back</h2>
-                        <p className="text-gray-500 dark:text-gray-400 mb-6">Enter your credentials to continue.</p>
+                        <h2 className="text-3xl font-bold mb-2">Prototype Login</h2>
+                        <p className="text-gray-500 dark:text-gray-400 mb-6">Authentication is simulated. Use the prefilled demo credentials and do not enter a real password.</p>
                         
                         <div className="grid grid-cols-2 gap-4 mb-6">
-                            <Button variant="secondary" className="w-full flex items-center justify-center space-x-2">
+                            <Button variant="secondary" disabled className="w-full flex items-center justify-center space-x-2">
                                 <GoogleIcon />
-                                <span>Google</span>
+                                <span>Google (Not connected)</span>
                             </Button>
-                            <Button variant="secondary" className="w-full flex items-center justify-center space-x-2">
+                            <Button variant="secondary" disabled className="w-full flex items-center justify-center space-x-2">
                                 <Github size={20}/>
-                                <span>GitHub</span>
+                                <span>GitHub (Not connected)</span>
                             </Button>
                         </div>
 
@@ -195,8 +195,8 @@ const LoginPage: React.FC = () => {
                         animate="visible"
                         exit="exit"
                     >
-                        <h2 className="text-3xl font-bold mb-2">Create Account</h2>
-                        <p className="text-gray-500 dark:text-gray-400 mb-6">Join DeepThink and start training.</p>
+                        <h2 className="text-3xl font-bold mb-2">Preview Signup</h2>
+                        <p className="text-gray-500 dark:text-gray-400 mb-6">No production account is created. Use fictional details and do not reuse a real password.</p>
                         
                         <form onSubmit={handleSubmit} className="space-y-4">
                            <Input 
@@ -227,7 +227,7 @@ const LoginPage: React.FC = () => {
                             {error && <p className="text-red-500 text-sm text-center">{error}</p>}
                             
                             <Button type="submit" className="w-full" size="lg" disabled={isLoading}>
-                                {isLoading ? 'Creating...' : 'Create Account'}
+                                {isLoading ? 'Opening Demo...' : 'Continue in Demo'}
                             </Button>
 
                              <div className="text-center text-sm text-gray-500 dark:text-gray-400 pt-2">
@@ -247,8 +247,8 @@ const LoginPage: React.FC = () => {
                         animate="visible"
                         exit="exit"
                     >
-                        <h2 className="text-3xl font-bold mb-2">Reset Password</h2>
-                        <p className="text-gray-500 dark:text-gray-400 mb-6">Enter your email and we'll send you a link to get back into your account.</p>
+                        <h2 className="text-3xl font-bold mb-2">Preview Password Reset</h2>
+                        <p className="text-gray-500 dark:text-gray-400 mb-6">This only demonstrates the interface. No email will be sent, so use a fictional address.</p>
                         
                         <form onSubmit={handleSubmit} className="space-y-4">
                             <Input 
@@ -263,7 +263,7 @@ const LoginPage: React.FC = () => {
                             {error && <p className="text-red-500 text-sm text-center">{error}</p>}
                             
                             <Button type="submit" className="w-full" size="lg" disabled={isLoading}>
-                                {isLoading ? 'Sending...' : 'Send Reset Link'}
+                                {isLoading ? 'Loading...' : 'Preview Reset Flow'}
                             </Button>
 
                              <div className="text-center text-sm text-gray-500 dark:text-gray-400 pt-2">
@@ -285,9 +285,9 @@ const LoginPage: React.FC = () => {
                         className="text-center"
                     >
                         <Mail size={48} className="mx-auto text-green-500 mb-4" />
-                        <h2 className="text-3xl font-bold mb-2">Check Your Email</h2>
+                        <h2 className="text-3xl font-bold mb-2">Prototype Step Complete</h2>
                         <p className="text-gray-500 dark:text-gray-400 mb-6">
-                            We've sent a password reset link to <span className="font-semibold">{email}</span>. Please follow the instructions to reset your password.
+                            No reset email was sent to <span className="font-semibold">{email}</span>. Authentication and email delivery are not connected in this Public Alpha.
                         </p>
                         
                         <Button onClick={() => setView('login')} className="w-full" size="lg">

@@ -35,8 +35,8 @@ const LandingHeader: React.FC = () => {
 
     const navLinks = [
         { title: 'Features', id: 'features' },
-        { title: 'Pricing', id: 'pricing' },
-        { title: 'Testimonials', id: 'testimonials' },
+        { title: 'Conceptual Editions', id: 'pricing' },
+        { title: 'UI Examples', id: 'testimonials' },
         { title: 'FAQ', id: 'faq' },
     ];
 
@@ -59,7 +59,7 @@ const LandingHeader: React.FC = () => {
                 </nav>
                 <div className="hidden md:flex items-center space-x-4">
                     <ThemeToggle />
-                    <Button onClick={() => navigate('/login')} variant="ghost">Login</Button>
+                    <Button onClick={() => navigate('/login')} variant="ghost">Demo Login</Button>
                 </div>
                 <div className="md:hidden">
                     <button onClick={() => setIsMenuOpen(!isMenuOpen)} className="p-2" aria-label="Toggle menu">
@@ -97,7 +97,7 @@ const LandingHeader: React.FC = () => {
                              <button key={link.id} type="button" onClick={() => scrollToSection(link.id)} className="text-2xl font-semibold hover:text-light-accent dark:hover:text-dark-accent transition-colors">{link.title}</button>
                         ))}
                         <div className="border-t border-gray-200 dark:border-gray-700 w-full my-4"></div>
-                        <Button onClick={() => navigateAndCloseMenu('/login')} variant="primary" size="lg">Login</Button>
+                        <Button onClick={() => navigateAndCloseMenu('/login')} variant="primary" size="lg">Demo Login</Button>
                         <ThemeToggle />
                     </motion.div>
                 </motion.div>

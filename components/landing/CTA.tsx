@@ -27,9 +27,10 @@ const CTA: React.FC = () => {
                     transition={{ duration: 0.6 }}
                 >
                     {/* Main CTA part */}
-                    <h2 className="text-4xl md:text-5xl font-bold mb-4">Ready to Master Your Intuition?</h2>
-                    <p className="text-xl text-gray-600 dark:text-gray-300 mb-8">Start your journey today. Your first scenario is on us.</p>
-                    <Button size="lg" onClick={() => navigate('/login')} variant="primary">Get Started for Free</Button>
+                    <p className="text-sm font-semibold uppercase tracking-widest text-light-accent dark:text-dark-accent mb-3">Open-source Public Alpha</p>
+                    <h2 className="text-4xl md:text-5xl font-bold mb-4">Explore the Prototype Carefully</h2>
+                    <p className="text-xl text-gray-600 dark:text-gray-300 mb-8">Try the demo with fictional or sanitized data. AI output is experimental and should not guide high-stakes decisions.</p>
+                    <Button size="lg" onClick={() => navigate('/login')} variant="primary">Open Demo Login</Button>
                     
                     {/* Divider */}
                     <div className="my-12 flex items-center justify-center">
@@ -38,18 +39,11 @@ const CTA: React.FC = () => {
 
                     {/* Newsletter part */}
                     <div>
-                        <h3 className="text-2xl font-bold">Stay Updated</h3>
+                        <h3 className="text-2xl font-bold">Follow Development</h3>
                         <p className="text-gray-600 dark:text-gray-400 mt-2 mb-6 max-w-lg mx-auto">
-                            Get the latest news, feature updates, and intuition-training tips from DeepThink delivered to your inbox.
+                            Review the public roadmap, open issues, or contribute on GitHub. No email newsletter is currently operated.
                         </p>
-                        <form className="flex flex-col sm:flex-row w-full max-w-md gap-2 mx-auto">
-                            <input
-                                type="email"
-                                placeholder="you@example.com"
-                                className="w-full bg-light-primary dark:bg-dark-primary text-light-text dark:text-dark-text border border-gray-300 dark:border-gray-700 rounded-lg py-3 px-4 focus:outline-none focus:ring-2 focus:ring-light-accent dark:focus:ring-dark-accent transition-colors"
-                            />
-                            <Button type="submit" variant="secondary" className="flex-shrink-0">Subscribe</Button>
-                        </form>
+                        <Button onClick={() => navigate('/community')} variant="secondary">Community & Contributors</Button>
                     </div>
                 </motion.div>
             </div>

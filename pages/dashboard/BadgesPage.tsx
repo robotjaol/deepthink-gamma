@@ -9,7 +9,7 @@ const BadgesPage: React.FC = () => {
     const { user } = useAuth();
     // In a real app, user?.id would come from the auth context.
     // For the demo, we hardcode the main dummy user's ID 'user-1' if the logged-in user is the dummy one.
-    const currentUserId = user?.email === 'user@deepthink.com' ? 'user-1' : user?.id;
+    const currentUserId = user?.email === 'demo@example.com' ? 'user-1' : user?.id;
 
     const earnedBadgeIds = DUMMY_USER_BADGES
         .filter(ub => ub.userId === currentUserId)

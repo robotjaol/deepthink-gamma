@@ -60,15 +60,15 @@ const FAQ: React.FC = () => (
             </AccordionItem>
             {/* FIX: The error suggests children are missing. Ensured children are correctly passed to each AccordionItem component. */}
             <AccordionItem title="Is my performance data private?">
-                <p>Yes, your individual performance data and analysis reports are completely private to your account. We only use anonymized, aggregated data to improve our AI models and overall platform.</p>
+                <p>No production privacy guarantee applies to this alpha. Some state stays in your browser, while content used by AI features may be sent to Google Gemini. Use only fictional or sanitized data and read the Alpha Privacy Notice before experimenting.</p>
             </AccordionItem>
             {/* FIX: The error suggests children are missing. Ensured children are correctly passed to each AccordionItem component. */}
             <AccordionItem title="Can I use DeepThink with my team?">
-                <p>Absolutely! We offer an Enterprise plan that includes team management features, custom scenario creation for your organization, and aggregate team analytics. Please contact our sales team for more information.</p>
+                <p>Not as a production team service. Organization features shown on the site are product-direction concepts only; there is no Enterprise plan, account management, or commercial support offering today.</p>
             </AccordionItem>
             {/* FIX: The error suggests children are missing. Ensured children are correctly passed to each AccordionItem component. */}
-            <AccordionItem title="What if I don't have a subscription?">
-                <p>Our Starter plan is completely free and allows you to try one scenario per month. This is a great way to experience the core functionality of DeepThink before upgrading to a Pro plan for unlimited access.</p>
+            <AccordionItem title="Do I need a subscription?">
+                <p>No. The repository is an open-source Public Alpha under the MIT License. The edition cards are illustrative concepts, not purchasable subscriptions or promises of future pricing.</p>
             </AccordionItem>
         </div>
     </motion.section>

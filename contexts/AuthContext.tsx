@@ -32,7 +32,7 @@ interface AuthProviderProps {
 const DUMMY_USER: User = {
     id: '1',
     name: 'Alex Johnson',
-    email: 'user@deepthink.com',
+    email: 'demo@example.com',
     profilePictureUrl: 'https://picsum.photos/id/1005/200/200',
     hobbies: ['Chess', 'Reading', 'Hiking'],
     contacts: {
@@ -48,18 +48,16 @@ export const AuthProvider: React.FC<AuthProviderProps> = ({ children }) => {
 
   const login = useCallback(async (email: string, pass: string): Promise<boolean> => {
     // Dummy hardcoded login
-    if (email === 'user@deepthink.com' && pass === 'password') {
+    if (email === 'demo@example.com' && pass === 'password') {
       setUser(DUMMY_USER);
       return true;
     }
     return false;
   }, []);
 
-  const signup = useCallback(async (name: string, email: string, pass: string): Promise<boolean> => {
+  const signup = useCallback(async (name: string, email: string, _pass: string): Promise<boolean> => {
     // Dummy signup logic
-    console.log("Signing up with:", { name, email, pass });
-    // In a real app, you'd call your backend here.
-    // For now, we'll just log them in with the dummy user after "signing up".
+    // Inputs remain in memory only; never log prototype credentials.
     setUser({ ...DUMMY_USER, name, email });
     return true;
   }, []);
@@ -78,10 +76,9 @@ export const AuthProvider: React.FC<AuthProviderProps> = ({ children }) => {
     });
   }, []);
 
-  const sendPasswordResetEmail = useCallback(async (email: string): Promise<boolean> => {
+  const sendPasswordResetEmail = useCallback(async (_email: string): Promise<boolean> => {
     // Dummy implementation
-    console.log(`Password reset link sent to: ${email}`);
-    // In a real app, this would trigger a backend service (e.g., Supabase Auth).
+    // No message is sent while authentication remains simulated.
     return true;
   }, []);
 

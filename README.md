@@ -204,7 +204,7 @@ deepthink-gamma/
 ├── .github/             CI, Dependabot, and contribution templates
 ├── constants.ts         Prototype scenarios and other dummy fixtures
 ├── supabase.md          Draft database schema and RLS setup
-└── todo.md              Detailed Supabase migration notes
+└── todo.md              Prioritized Public Alpha implementation backlog
 ```
 
 ## Security and responsible use

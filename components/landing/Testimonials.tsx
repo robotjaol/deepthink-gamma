@@ -11,9 +11,9 @@ const sectionVariants: Variants = {
 };
 
 const testimonialsData = [
-    { name: "Sarah L., PR Director", quote: "DeepThink completely changed how I approach crisis management. The scenarios are incredibly realistic, and the AI feedback is like having a personal mentor.", avatar: "https://picsum.photos/id/1025/100/100" },
-    { name: "Michael B., Product Lead", quote: "I've never seen a tool that targets the 'gut feeling' part of my job so effectively. It's become essential for my team's weekly training.", avatar: "https://picsum.photos/id/1027/100/100" },
-    { name: "Emily C., CEO", quote: "As an executive, my decisions have huge consequences. DeepThink provides a safe, high-stakes environment to test my judgment. Invaluable.", avatar: "https://picsum.photos/id/1011/100/100" },
+    { name: "Fictional PR lead", quote: "A crisis-response scenario could help me compare several decisions before discussing the trade-offs with a mentor.", avatar: "https://picsum.photos/id/1025/100/100" },
+    { name: "Fictional product lead", quote: "A practice loop like this could make a useful starting point for a team retrospective—not a replacement for expert review.", avatar: "https://picsum.photos/id/1027/100/100" },
+    { name: "Fictional operations leader", quote: "Exploring an ambiguous scenario could help me identify assumptions and questions I might otherwise miss.", avatar: "https://picsum.photos/id/1011/100/100" },
 ];
 
 const Testimonials: React.FC = () => (
@@ -26,13 +26,17 @@ const Testimonials: React.FC = () => (
         variants={sectionVariants}
     >
         <div className="container mx-auto px-6 text-center">
-            <h2 className="text-4xl font-bold mb-16">Why Professionals Trust DeepThink</h2>
+            <p className="text-sm font-semibold text-light-accent dark:text-dark-accent uppercase tracking-widest mb-3">Demo content — not endorsements</p>
+            <h2 className="text-4xl font-bold mb-4">Illustrative UI Testimonials</h2>
+            <p className="text-gray-600 dark:text-gray-400 mb-12 max-w-3xl mx-auto">
+                Every name, role, quote, and avatar below is fictional placeholder content used only to demonstrate the interface. These are not real users, customers, reviews, or endorsements.
+            </p>
             <div className="grid md:grid-cols-3 gap-8">
                 {testimonialsData.map((t, i) => (
                     <div key={i} className="p-8 bg-light-secondary dark:bg-dark-secondary rounded-xl text-left">
                         <p className="italic mb-6">"{t.quote}"</p>
                         <div className="flex items-center">
-                            <img src={t.avatar} alt={t.name} className="w-12 h-12 rounded-full mr-4" loading="lazy" />
+                            <img src={t.avatar} alt={`Fictional demo avatar for ${t.name}`} className="w-12 h-12 rounded-full mr-4" loading="lazy" />
                             <div>
                                 <h4 className="font-bold">{t.name}</h4>
                             </div>
